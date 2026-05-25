@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AeroPart - Toko Sparepart Laptop Terpercaya</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="images/icon.jpg" alt="AeroPart Logo" class="logo-img">
+                <span>Aero<span class="highlight">Part</span></span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="active">Beranda</a></li>
+                <li><a href="#products">Sparepart</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#contact">Kontak</a></li>
+                <li><a href="#" class="cart-icon" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Sparepart Laptop <span class="highlight">Berkualitas</span></h1>
+                <p>AeroPart menyediakan sparepart laptop original dengan harga terbaik. Dapatkan produk terbaik untuk laptop kesayangan Anda.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Lihat Produk</a>
+                    <a href="#contact" class="btn btn-outline">Hubungi Kami</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <i class="fas fa-laptop-code"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Kategori <span class="highlight">Sparepart</span></h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <i class="fas fa-microchip"></i>
+                    <h3>RAM</h3>
+                    <p>DDR3, DDR4, DDR5</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-hdd"></i>
+                    <h3>Storage</h3>
+                    <p>SSD, HDD, NVMe</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-battery-full"></i>
+                    <h3>Baterai</h3>
+                    <p>Original & Compatible</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-keyboard"></i>
+                    <h3>Keyboard</h3>
+                    <p>Berbagai merk laptop</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-fan"></i>
+                    <h3>Kipas Pendingin</h3>
+                    <p>Cooling Fan</p>
+                </div>
+                <div class="category-card">
+                    <i class="fas fa-plug"></i>
+                    <h3>Charger</h3>
+                    <p>Adapter Original</p>
+                </div>   
+                <div class="category-card">
+                    <i class="fas fa-desktop"></i>
+                    <h3>Casing PC</h3>
+                    <p>Mid Tower, Full Tower</p>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title"><span class="highlight">Sparepart</span></h2>
+            <div class="product-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="ram">RAM</button>
+                <button class="filter-btn" data-filter="storage">Storage</button>
+                <button class="filter-btn" data-filter="battery">Baterai</button>
+                <button class="filter-btn" data-filter="casing">Casing PC</button>
+            </div>
+            <div class="product-grid" id="productGrid">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>Tentang <span class="highlight">AeroPart</span></h2>
+                <p>AeroPart adalah toko sparepart laptop terpercaya yang berkomitmen menghadirkan komponen berkualitas tinggi dengan harga terjangkau.
+                     Kami menyediakan berbagai kebutuhan laptop mulai dari RAM, SSD, baterai, hingga aksesoris pendukung lainnya.
+                     Dengan dukungan teknisi berpengalaman, kami siap membantu Anda menemukan solusi terbaik untuk perangkat laptop kesayangan.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <h3>5000+</h3>
+                        <p>Pelanggan Puas</p>
+                    </div>
+                    <div class="stat">
+                        <h3>1000+</h3>
+                        <p>Produk Terjual</p>
+                    </div>
+                    <div class="stat">
+                        <h3>98%</h3>
+                        <p>Ulasan Positif</p>
+                    </div>
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>Layanan Support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Hubungi <span class="highlight">Kami</span></h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Alamat</h3>
+                            <p>JL. KH. AHMAD KHAIRUN KP. LEDUG, Kecamatan Jatiuwung, Kota Tangerang, Provinsi Banten</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Telepon</h3>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info21aeropart@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Jam Operasional</h3>
+                            <p>Senin - Sabtu: 09:00 - 20:00</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Nama Lengkap" required>
+                    <input type="email" placeholder="Email" required>
+                    <textarea rows="5" placeholder="Pesan"></textarea>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-cart">Keranjang kosong</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cartTotal">Rp 0</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                
+                <div class="footer-logo">
+                <div class="logo">
+                    <img src="images/icon.jpg" alt="AeroPart Logo" class="logo-img">
+                    <span>Aero<span class="highlight">Part</span></span>
+                </div>
+                    <p>Solusi sparepart laptop terpercaya untuk kebutuhan Anda.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Menu</h4>
+                    <ul>
+                        <li><a href="#home">Beranda</a></li>
+                        <li><a href="#products">Produk</a></li>
+                        <li><a href="#about">Tentang</a></li>
+                        <li><a href="#contact">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Kebijakan</h4>
+                    <ul>
+                        <li><a href="#">Kebijakan Privasi</a></li>
+                        <li><a href="#">Syarat & Ketentuan</a></li>
+                        <li><a href="#">Garansi</a></li>
+                        <li><a href="#">Pengembalian</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Ikuti Kami</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AeroPart. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
